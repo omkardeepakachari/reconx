@@ -33,4 +33,4 @@ Notes
 - Amounts use NUMERIC to avoid floating-point money errors.
 - Transaction IDs are used for reconciliation.
 - Real customer financial data must be handled securely.
-- The schema will evolve as ReconX develops.
+- The schema will evolve as ReconX develops. 
