@@ -1,3 +1,4 @@
+
 import pandas as pd
 from src.reconciliation_engine import reconcile_transactions
 
@@ -14,7 +15,6 @@ def test_matched_transaction():
     })
 
     result = reconcile_transactions(bank, payment)
-
     assert result.iloc[0]["reconciliation_status"] == "MATCHED"
 
 
@@ -30,7 +30,6 @@ def test_missing_in_payment():
     })
 
     result = reconcile_transactions(bank, payment)
-
     assert result.iloc[0]["reconciliation_status"] == "MISSING_IN_PAYMENT"
 
 
@@ -46,7 +45,6 @@ def test_missing_in_bank():
     })
 
     result = reconcile_transactions(bank, payment)
-
     assert result.iloc[0]["reconciliation_status"] == "MISSING_IN_BANK"
 
 
@@ -62,5 +60,4 @@ def test_amount_mismatch():
     })
 
     result = reconcile_transactions(bank, payment)
-
     assert result.iloc[0]["reconciliation_status"] == "AMOUNT_MISMATCH"
