@@ -1,0 +1,4 @@
+transaction_id,transaction_date_bank,amount_bank,status_bank,transaction_date_payment,amount_payment,status_payment,_merge,reconciliation_status,exception_priority,investigation_status
+TX003,2026-12-03,8000.0,SUCCESS,2026-12-03,7500.0,SUCCESS,both,AMOUNT_MISMATCH,HIGH,OPEN
+TX004,2026-12-04,1200.0,SUCCESS,,,,left_only,MISSING_IN_PAYMENT,MEDIUM,OPEN
+TX006,,,,2026-12-06,1500.0,SUCCESS,right_only,MISSING_IN_BANK,MEDIUM,OPEN
